@@ -9,16 +9,16 @@
   | Product| Introduction |
   | ------ | ------------ |
   | [SPOKE](https://github.com/42ch-dev/spoke) | Standardized Programmable Ontology Knowledge Engine - Protocol for narrative products. |
-  | [Mindcore](https://github.com/42ch-dev/mindcore) | A Rust core and runtime for transactional agent memory, provenance-backed knowledge, and auditable cognition. |
-  | [Nexus](https://github.com/42ch-dev/nexus) | An AI-driven narrative orchestration toolset. |
+  | [Mindcore](https://github.com/42ch-dev/mindcore) | (WIP) A Rust core and runtime for transactional agent memory, provenance-backed knowledge, and auditable cognition. |
+  | [Nexus](https://github.com/42ch-dev/nexus) | (WIP) An AI-driven narrative orchestration toolset. |
 
 - 🌟 [Morning Star](https://mstar.page/) - Opensource toolkits for AI Agents & Devs - Builder / Maintainer
   
   | Product| Introduction |
   | ------ | ------------ |
   | [mstar-harness](https://github.com/btspoony/mstar-harness) | An omni-plugin for harness engineering workflows with multi-agents, programmatic gates and skills. |
-  | [mstar-inspector](https://github.com/btspoony/mstar-inspector) (Alpha) | A self-hosted Github Bot for automated PR reviews and bug detection. |
-  | [mstar-factory](https://github.com/btspoony/mstar-factory) (WIP) | A local multi-agent software factory with sovereign foreman minds—turning isolated prototyping & delivery pipelines into a themeable, playful desktop-pet supervisor. |
+  | [mstar-inspector](https://github.com/btspoony/mstar-inspector) | (Alpha) A self-hosted Github Bot for automated PR reviews and bug detection. |
+  | [mstar-factory](https://github.com/btspoony/mstar-factory) | (WIP) A local multi-agent software factory with sovereign foreman minds—turning isolated prototyping & delivery pipelines into a themeable, playful desktop-pet supervisor. |
 
 - 🫍 Maintaining a list of [DSH](https://github.com/deepseek-ai/deepseek-harness) (Deepseek Harness) plugins/tools
   
