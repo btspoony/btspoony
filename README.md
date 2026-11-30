@@ -17,8 +17,8 @@
   | Product| Introduction |
   | ------ | ------------ |
   | [mstar-harness](https://github.com/btspoony/mstar-harness) | An omni-plugin for harness engineering workflows with multi-agents, programmatic gates and skills. |
-  | [mstar-inspector](https://github.com/btspoony/mstar-inspector) | A self-hosted Github Bot for automated PR reviews and bug detection. |
-  | mstar-factory | Coming Soon |
+  | [mstar-inspector](https://github.com/btspoony/mstar-inspector) (Alpha) | A self-hosted Github Bot for automated PR reviews and bug detection. |
+  | [mstar-factory](https://github.com/btspoony/mstar-factory) (WIP) | A local multi-agent software factory with sovereign foreman minds—turning isolated prototyping & delivery pipelines into a themeable, playful desktop-pet supervisor. |
 
 - 🫍 Maintaining a list of [DSH](https://github.com/deepseek-ai/deepseek-harness) (Deepseek Harness) plugins/tools
   
