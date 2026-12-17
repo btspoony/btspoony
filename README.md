@@ -9,6 +9,7 @@
   | Product| Introduction |
   | ------ | ------------ |
   | [SPOKE](https://github.com/42ch-dev/spoke) | Standardized Programmable Ontology Knowledge Engine - Protocol for narrative products. |
+  | [Agents Hub](https://github.com/42ch-dev/agents-hub) | (WIP) Aggregated Rust & NSHM SDK for local multi-agent harness discovery and headless execution. |
   | [Mindcore](https://github.com/42ch-dev/mindcore) | (WIP) A Rust core and runtime for transactional agent memory, provenance-backed knowledge, and auditable cognition. |
   | [Nexus](https://github.com/42ch-dev/nexus) | (WIP) An AI-driven narrative orchestration toolset. |
 
